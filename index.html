@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Подарок 🌸</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#050507;color:#eee;font-family:system-ui,-apple-system,Segoe UI,sans-serif;overflow:hidden}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+.scene{width:min(82vw,390px);height:min(68vh,470px);position:relative;display:grid;place-items:center}
+svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 12px #a96cc455)}
+.stem,.leaf,.petal,.stamen{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease forwards;fill-opacity:0}
+.stem{stroke:#6fba83;stroke-width:5;stroke-linecap:round;animation-delay:.7s}
+.leaf{stroke:#65a979;stroke-width:3;fill:#286c43;animation-delay:1.6s}
+.petal{stroke:#d9a8f4;stroke-width:2.4;fill:#b77add;animation:open 2s cubic-bezier(.2,.8,.2,1) forwards;transform-box:fill-box;transform-origin:50% 100%;transform:scale(.08);animation-delay:2.1s}
+.petal.mid{fill:#d7a5ed;stroke:#f0cafa;animation-delay:2.35s}
+.stamen{stroke:#f3d37b;stroke-width:2.2;stroke-linecap:round;animation-delay:3.3s}
+.center{fill:#f4d57c;opacity:0;animation:fade 1s 3.4s forwards}
+.caption{font-size:clamp(18px,5vw,25px);letter-spacing:.04em;color:#e5c7f5;opacity:0;animation:fade 1.4s 4s forwards;text-shadow:0 0 18px #b77add66}
+.sub{font-size:13px;color:#777;margin-top:10px;opacity:0;animation:fade 1.4s 4.7s forwards}
+@keyframes draw{to{stroke-dashoffset:0;fill-opacity:1}}
+@keyframes open{to{transform:scale(1);fill-opacity:1}}
+@keyframes fade{to{opacity:1}}
+</style></head>
+<body><main>
+<div class="scene" aria-label="Анимированная лилия">
+<svg viewBox="0 0 300 430" role="img" aria-label="Лиловая лилия">
+<path class="stem" pathLength="1" d="M150 390 C148 330 155 280 150 220" fill="none"/>
+<path class="leaf" pathLength="1" d="M150 322 C105 272 53 280 48 294 C91 316 124 326 150 322Z"/>
+<path class="leaf" pathLength="1" d="M151 350 C191 300 232 309 243 321 C216 346 184 357 151 350Z"/>
+<path class="leaf" pathLength="1" d="M150 275 C116 242 91 246 82 255 C102 278 126 285 150 275Z"/>
+<g>
+<path class="petal" d="M150 211 C105 190 75 140 104 99 C130 110 147 148 150 211Z"/>
+<path class="petal mid" d="M150 211 C116 158 119 92 150 65 C181 92 184 158 150 211Z"/>
+<path class="petal" d="M150 211 C195 190 225 140 196 99 C170 110 153 148 150 211Z"/>
+<path class="petal mid" d="M150 211 C92 204 58 168 65 136 C99 132 132 164 150 211Z"/>
+<path class="petal mid" d="M150 211 C208 204 242 168 235 136 C201 132 168 164 150 211Z"/>
+<path class="petal" d="M150 211 C124 177 126 129 150 111 C174 129 176 177 150 211Z"/>
+<path class="stamen" pathLength="1" d="M150 190 L130 132 M150 190 L143 119 M150 190 L160 119 M150 190 L174 132" fill="none"/>
+<circle class="center" cx="130" cy="132" r="4"/><circle class="center" cx="143" cy="119" r="4"/><circle class="center" cx="160" cy="119" r="4"/><circle class="center" cx="174" cy="132" r="4"/>
+</g></svg></div>
+<div class="caption">Немного красоты для тебя</div><div class="sub">Пусть на душе будет тепло 🌸</div>
+</main></body></html>
